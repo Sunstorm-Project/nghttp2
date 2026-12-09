@@ -1,7 +1,7 @@
 PKG_CODE="SSTngh2"
 VERSION="1.68.1"
 URL="https://github.com/nghttp2/nghttp2/releases/download/v1.68.1/nghttp2-1.68.1.tar.gz"
-SHA256=""
+SHA256="ceb434c1f9dfe2a9d305b6b797786fb9227484dfa88508d14ca1c50263db55d3"
 
 build_nghttp2() {
     banner "Building: nghttp2 ${VERSION}"
